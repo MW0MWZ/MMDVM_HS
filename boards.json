@@ -14,7 +14,7 @@
     {"id": "zum_rpi", "name": "ZUMspot RPi", "config": "ZUMspot_RPi.h", "gpio": {"boot0": 20, "reset": 21}},
     {"id": "zum_dualband", "name": "ZUMspot RPi dual band", "config": "ZUMspot_dualband.h", "gpio": {"boot0": 20, "reset": 21}},
     {"id": "zum_rpi-duplex", "name": "ZUMspot RPi duplex", "config": "ZUMspot_duplex.h", "gpio": {"boot0": 20, "reset": 21}},
-    {"id": "zum_usb", "name": "ZUMspot USB stick", "config": "ZUMspot_USB.h"},
+    {"id": "zum_usb", "name": "ZUMspot USB", "config": "ZUMspot_USB.h"},
     {"id": "zum_libre", "name": "ZUMspot Libre Kit", "config": "ZUMspot_Libre.h"},
     {"id": "skybridge", "name": "SkyBridge (14.7456 MHz TCXO)", "config": "SkyBridge_RPi.h", "gpio": {"boot0": 20, "reset": 21}},
     {"id": "nanodv_npi", "name": "NANO_DV NPi (BG4TGO)", "config": "NanoDV_NPI.h", "gpio": {"boot0": 20, "reset": 21}},
